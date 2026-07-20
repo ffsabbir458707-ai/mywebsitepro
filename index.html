@@ -1,26 +1,256 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Secret Page</title>
-<style>
-body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff6a88,#ff99ac);display:flex;justify-content:center;align-items:center;height:100vh}
-.box{background:#fff;padding:30px;border-radius:15px;text-align:center;width:320px;box-shadow:0 0 20px rgba(0,0,0,.2)}
-input{width:90%;padding:10px;border-radius:8px;border:1px solid #ccc;margin:10px 0}
-button{padding:10px 20px;border:none;border-radius:8px;background:#ff4d6d;color:#fff;cursor:pointer}
-#message{display:none}
-</style>
-</head>
-<body>
-<div class="box" id="login">
-<h2>🔒 Secret Page</h2>
-<h3>Sabbir Birth Date</h3>
-<input type="password" id="pass" placeholder="Enter Birth Date">
-<br><button onclick="check()">Open</button>
+for(let i=0;i<40;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💖";
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+h.style.fontSize=(15+Math.random()*25)+"px";
+document.body.appendChild(h);
+}
+</script>
+
+<div id="login">
+
+<div class="flower">🌹</div>
+
+<h1>Welcome Tani ❤️</h1>
+
+<p>Enter the Secret Password</p>
+
+<input
+type="password"
+id="password"
+placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+Unlock 💖
+</button>
+
 </div>
 
-<div class="box" id="message">
-<h2>❤️</h2>
-<h3>Allah roste amk maf kore daw</h3>
-<p><b>Allah roste amar sathe kotha bolo... 🥺❤️</b
+<div id="game">
+
+<h1 style="text-align:center;color:#ff2d75;">
+❤️ How Well Do You Know Sabbir ❤️
+</h1>
+
+<form id="quiz">
+
+<!-- ================= PART 2 ================= -->
+
+<div class="question">
+<h3>1. My Favourite Dish? 🍽️</h3>
+
+<label><input type="radio" name="q1" value="0"> Pizza</label>
+<label><input type="radio" name="q1" value="0"> Burger</label>
+<label><input type="radio" name="q1" value="1"> Kacchi</label>
+<label><input type="radio" name="q1" value="0"> Pasta</label>
+
+</div>
+
+<div class="question">
+<h3>2. My Favourite Country? 🌍</h3>
+
+<label><input type="radio" name="q2" value="0"> USA</label>
+<label><input type="radio" name="q2" value="1"> UK</label>
+<label><input type="radio" name="q2" value="0"> Canada</label>
+<label><input type="radio" name="q2" value="0"> Japan</label>
+
+</div>
+
+<div class="question">
+<h3>3. My Favourite Animal? 🐦</h3>
+
+<label><input type="radio" name="q3" value="0"> Cat</label>
+<label><input type="radio" name="q3" value="0"> Dog</label>
+<label><input type="radio" name="q3" value="1"> Bird</label>
+<label><input type="radio" name="q3" value="0"> Tiger</label>
+
+</div>
+
+<div class="question">
+<h3>4. My Favourite Sport? 🏏</h3>
+
+<label><input type="radio" name="q4" value="0"> Football</label>
+<label><input type="radio" name="q4" value="1"> Cricket</label>
+<label><input type="radio" name="q4" value="0"> Tennis</label>
+<label><input type="radio" name="q4" value="0"> Badminton</label>
+
+</div>
+
+<div class="question">
+<h3>5. My Favourite Cloth? 👕</h3>
+
+<label><input type="radio" name="q5" value="0"> T-Shirt</label>
+<label><input type="radio" name="q5" value="1"> Shirt</label>
+<label><input type="radio" name="q5" value="0"> Panjabi</label>
+<label><input type="radio" name="q5" value="0"> Hoodie</label>
+
+</div>
+
+<div class="question">
+<h3>6. Tani Loves Who Most? ❤️</h3>
+
+<label><input type="radio" name="q6" value="1"> Sabbir</label>
+<label><input type="radio" name="q6" value="0"> Family</label>
+<label><input type="radio" name="q6" value="0"> Friends</label>
+<label><input type="radio" name="q6" value="0"> Nobody 😅</label>
+
+</div>
+
+<div class="question">
+<h3>7. My Favourite Colour? 🎨</h3>
+
+<label><input type="radio" name="q7" value="1"> Blue</label>
+<label><input type="radio" name="q7" value="0"> Black</label>
+<label><input type="radio" name="q7" value="0"> White</label>
+<label><input type="radio" name="q7" value="0"> Red</label>
+
+</div>
+
+<div class="question">
+<h3>8. Which One Describes Me Best? 😎</h3>
+
+<label><input type="radio" name="q8" value="0"> Lazy</label>
+<label><input type="radio" name="q8" value="1"> Caring</label>
+<label><input type="radio" name="q8" value="0"> Angry</label>
+<label><input type="radio" name="q8" value="0"> Funny</label>
+
+</div>
+
+<div class="question">
+<h3>9. What Makes Me Happiest? 😊</h3>
+
+<label><input type="radio" name="q9" value="1"> Talking with Tani</label>
+<label><input type="radio" name="q9" value="0"> Sleeping</label>
+<label><input type="radio" name="q9" value="0"> Gaming</label>
+<label><input type="radio" name="q9" value="0"> Shopping</label>
+
+</div>
+
+<div class="question">
+<h3>10. How Much Do I Love Tani? 💖</h3>
+
+<label><input type="radio" name="q10" value="0"> Little</label>
+<label><input type="radio" name="q10" value="0"> Normal</label>
+<label><input type="radio" name="q10" value="0"> Very Much</label>
+<label><input type="radio" name="q10" value="1"> Infinity ♾️</label>
+
+</div>
+
+<button type="button" onclick="showResult()">
+Submit Answers ❤️
+</button>
+
+</form>
+
+<div id="result"></div>
+
+<!-- ===== END OF PART 2 ===== -->
+<!-- ===================== PART 3 ===================== -->
+
+<script>
+function checkPassword(){
+
+let pass=document.getElementById("password").value.trim();
+
+if(pass==="I love you"){
+
+document.getElementById("login").style.display="none";
+document.getElementById("game").style.display="block";
+
+}else{
+
+alert("❌ Wrong Password!");
+
+}
+
+}
+
+function showResult(){
+
+let score=0;
+
+for(let i=1;i<=10;i++){
+
+let ans=document.querySelector('input[name="q'+i+'"]:checked');
+
+if(ans){
+score+=Number(ans.value);
+}
+
+}
+
+let wrong=10-score;
+let percent=score*10;
+
+let message="";
+
+if(score==10){
+
+message=`
+<h2>👑 Perfect Score 👑</h2>
+
+<p>🌹 Tani, You Know Sabbir Perfectly! 🌹</p>
+
+<h1>❤️ I LOVE YOU FOREVER ❤️</h1>
+
+<p>💖 You Are My Everything 💖</p>
+`;
+
+}else if(score>=8){
+
+message=`
+<h2>🥰 Amazing!</h2>
+
+<p>You know Sabbir very well. ❤️</p>
+`;
+
+}else if(score>=5){
+
+message=`
+<h2>😊 Good Job!</h2>
+
+<p>You know Sabbir, but not completely.</p>
+`;
+
+}else{
+
+message=`
+<h2>😅 Oops!</h2>
+
+<p>You need to know Sabbir a little more.</p>
+`;
+
+}
+
+document.getElementById("result").innerHTML=`
+
+<hr>
+
+<h2>📊 Quiz Result</h2>
+
+<h3>✅ Correct : ${score} / 10</h3>
+
+<h3>❌ Wrong : ${wrong} / 10</h3>
+
+<h3>💯 Score : ${percent}%</h3>
+
+${message}
+
+`;
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+
+}
+</script>
+
+</div>
+
+</body>
+</html>
+
+
